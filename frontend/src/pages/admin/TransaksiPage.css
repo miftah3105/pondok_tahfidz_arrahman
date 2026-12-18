@@ -1,0 +1,236 @@
+.transaksi-page {
+  width: 100%;
+}
+
+.transaksi-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.transaksi-page-header h1 {
+  color: #315c46;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.transaksi-page-header p {
+  color: #78847d;
+  font-size: 14px;
+}
+
+.transaksi-refresh-button {
+  padding: 11px 16px;
+  background: #315c46;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.transaksi-refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.transaksi-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.transaksi-summary-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e5ebe7;
+  border-radius: 10px;
+}
+
+.transaksi-summary-card span {
+  color: #78847d;
+  font-size: 13px;
+}
+
+.transaksi-summary-card h2 {
+  color: #315c46;
+  font-size: 25px;
+  margin-top: 12px;
+}
+
+.transaksi-filter {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.transaksi-filter input,
+.transaksi-filter select {
+  padding: 12px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  background: white;
+  outline: none;
+}
+
+.transaksi-filter input {
+  flex: 1;
+}
+
+.transaksi-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e5ebe7;
+  border-radius: 10px;
+}
+
+.transaksi-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1000px;
+}
+
+.transaksi-table th,
+.transaksi-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #edf1ee;
+  font-size: 13px;
+}
+
+.transaksi-table th {
+  background: #f5f8f6;
+  color: #45564b;
+  font-weight: 600;
+}
+
+.transaksi-table td {
+  color: #59675e;
+}
+
+.transaksi-table td strong {
+  color: #315c46;
+}
+
+.transaksi-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #fff3d6;
+  color: #a56b00;
+}
+
+.status-berhasil {
+  background: #dff5e7;
+  color: #23834a;
+}
+
+.status-gagal {
+  background: #fde4e4;
+  color: #c0392b;
+}
+
+.transaksi-empty,
+.transaksi-message {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #89948d !important;
+}
+
+.transaksi-error {
+  padding: 20px;
+  color: #c0392b;
+}
+
+.transaksi-total {
+  margin-top: 15px;
+  color: #78847d;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .transaksi-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .transaksi-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .transaksi-filter {
+    flex-direction: column;
+  }
+
+  .transaksi-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tombol Verifikasi Pembayaran */
+.transaksi-verify-button {
+  padding: 8px 13px;
+  background: #315c46;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.transaksi-verify-button:hover {
+  background: #244c38;
+}
+
+.transaksi-verify-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.transaksi-no-action {
+  color: #9ca69f;
+  font-size: 13px;
+}
+
+/* Total pembayaran berhasil */
+.transaksi-total-pembayaran {
+  background: #103a2d;
+  color: #ffffff;
+  padding: 22px 26px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.transaksi-total-pembayaran span {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.transaksi-total-pembayaran h2 {
+  margin-top: 8px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Tombol coba lagi */
+.transaksi-error button {
+  margin-top: 12px;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #103a2d;
+  color: #ffffff;
+  cursor: pointer;
+}

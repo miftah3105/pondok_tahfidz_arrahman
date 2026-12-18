@@ -1,0 +1,245 @@
+.detail-pendaftaran-container {
+  width: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  color: #24352b;
+}
+
+.detail-pendaftaran-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.detail-pendaftaran-header h1 {
+  margin: 18px 0 8px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.detail-pendaftaran-header p {
+  margin: 0;
+  color: #77847a;
+  font-size: 14px;
+}
+
+.btn-kembali {
+  padding: 9px 15px;
+  background: #f0f4f0;
+  color: #315b40;
+  border: 1px solid #dce6dd;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-kembali:hover {
+  background: #e3ede5;
+}
+
+.btn-kembali:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pendaftaran-status {
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-menunggu {
+  color: #946200;
+  background: #fff3cd;
+}
+
+.status-diterima {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-ditolak {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.detail-pendaftaran-card {
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(25, 60, 35, 0.04);
+}
+
+.detail-pendaftaran-card h2 {
+  margin: 0 0 22px;
+  font-size: 18px;
+  color: #28543a;
+}
+
+.detail-pendaftaran-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.detail-pendaftaran-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.detail-pendaftaran-field span {
+  color: #849087;
+  font-size: 13px;
+}
+
+.detail-pendaftaran-field strong {
+  color: #293b30;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.detail-pendaftaran-description {
+  margin: -12px 0 15px;
+  color: #849087;
+  font-size: 13px;
+}
+
+.detail-pendaftaran-card textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+}
+
+.detail-pendaftaran-card textarea:focus {
+  border-color: #438456;
+  box-shadow: 0 0 0 3px rgba(67, 132, 86, 0.1);
+}
+
+.detail-pendaftaran-card textarea:disabled {
+  background: #f5f7f5;
+  cursor: not-allowed;
+}
+
+.detail-pendaftaran-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.btn-terima,
+.btn-tolak {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-terima {
+  background: #237344;
+}
+
+.btn-terima:hover {
+  background: #195b34;
+}
+
+.btn-tolak {
+  background: #dc4545;
+}
+
+.btn-tolak:hover {
+  background: #bd3030;
+}
+
+.btn-terima:disabled,
+.btn-tolak:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.detail-pendaftaran-alert {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.detail-pendaftaran-alert.success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbebca;
+}
+
+.detail-pendaftaran-alert.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+  overflow-wrap: anywhere;
+}
+
+.detail-pendaftaran-info {
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #f0f6f1;
+  color: #315b40;
+  font-size: 14px;
+}
+
+.detail-pendaftaran-loading {
+  padding: 30px;
+  color: #64746a;
+}
+
+@media (max-width: 768px) {
+  .detail-pendaftaran-container {
+    padding: 16px;
+  }
+
+  .detail-pendaftaran-header {
+    flex-direction: column;
+  }
+
+  .detail-pendaftaran-header h1 {
+    font-size: 22px;
+  }
+
+  .detail-pendaftaran-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .detail-pendaftaran-card {
+    padding: 18px;
+  }
+
+  .detail-pendaftaran-actions {
+    flex-direction: column;
+  }
+
+  .btn-terima,
+  .btn-tolak {
+    width: 100%;
+  }
+}

@@ -1,0 +1,620 @@
+.wali-registration {
+  width: min(100%, 1020px);
+  margin: 0 auto;
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.wali-registration :is(h2, h3, h4) {
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.wali-registration-intro {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+  padding: 26px 30px;
+  color: var(--white);
+  background: var(--brand-hero-background);
+  border-radius: 16px;
+}
+
+.wali-registration-intro::after {
+  position: absolute;
+  top: -65px;
+  right: -28px;
+  width: 205px;
+  height: 205px;
+  content: "";
+  border: 1px solid rgba(223, 184, 90, 0.22);
+  border-radius: 50%;
+  box-shadow: 0 0 0 23px rgba(223, 184, 90, 0.035), 0 0 0 48px rgba(223, 184, 90, 0.025);
+  pointer-events: none;
+}
+
+.wali-registration-eyebrow {
+  display: inline-block;
+  color: #f0d27d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  line-height: 1.45;
+}
+
+.wali-registration-intro h2 {
+  margin: 7px 0 6px;
+  color: var(--white);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.wali-registration-intro > p {
+  max-width: 670px;
+  margin: 0;
+  color: #d5e1da;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.wali-registration-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  padding: 8px 11px;
+  color: #edf5ef;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.wali-registration-note svg {
+  flex: 0 0 auto;
+  color: var(--gold-light);
+}
+
+.wali-registration-stepper {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 14px;
+  padding: 17px 22px;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 13px;
+}
+
+.wali-registration-step {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 9px;
+  color: #818b85;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.wali-registration-step-number {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: #718078;
+  background: #f1f3ef;
+  border: 1px solid #e6e9e3;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.wali-registration-step.is-current {
+  color: var(--forest-900);
+}
+
+.wali-registration-step.is-current .wali-registration-step-number,
+.wali-registration-step.is-complete .wali-registration-step-number {
+  color: var(--white);
+  background: var(--forest-800);
+  border-color: var(--forest-800);
+}
+
+.wali-registration-step.is-complete {
+  color: var(--forest-800);
+}
+
+.wali-registration-step-line {
+  height: 1px;
+  flex: 1 1 auto;
+  margin: 0 14px 0 5px;
+  background: #e3e7e1;
+}
+
+.wali-registration-form {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(20, 57, 45, 0.025);
+}
+
+.wali-registration-fields {
+  padding: 27px 30px 29px;
+}
+
+.wali-registration-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 23px;
+}
+
+.wali-registration-section-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--forest-800);
+  background: var(--forest-50);
+  border-radius: 12px;
+}
+
+.wali-registration-section-heading h3 {
+  margin: 0 0 4px;
+  color: var(--forest-900);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.wali-registration-section-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.wali-registration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 18px;
+}
+
+.wali-registration-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+  color: #36463d;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.wali-registration-field-full {
+  grid-column: 1 / -1;
+}
+
+.wali-registration-field > span b {
+  color: #a6493e;
+  font-weight: 700;
+}
+
+.wali-registration-field :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #dfe5e1;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.wali-registration-field textarea {
+  min-height: 86px;
+  resize: vertical;
+}
+
+.wali-registration-field :is(input, select, textarea)::placeholder {
+  color: #9aa49e;
+  opacity: 1;
+}
+
+.wali-registration-field :is(input, select, textarea):focus {
+  border-color: var(--forest-700);
+  outline: 0;
+  box-shadow: 0 0 0 3px rgba(31, 98, 76, 0.12);
+}
+
+.wali-registration-field :is(input, select, textarea)[readonly] {
+  color: #66756d;
+  background: #f6f7f4;
+  cursor: default;
+}
+
+.wali-registration-field small {
+  color: #818b85;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.wali-registration-review {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.wali-registration-review-group {
+  min-width: 0;
+  padding: 16px 17px 8px;
+  background: #fbfaf7;
+  border: 1px solid #ebe8df;
+  border-radius: 11px;
+}
+
+.wali-registration-review-group h4 {
+  margin: 0 0 8px;
+  color: var(--forest-900);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.wali-registration-review-row {
+  display: grid;
+  grid-template-columns: minmax(105px, 0.7fr) minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid #ece9e1;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.wali-registration-review-row > span {
+  color: var(--muted);
+}
+
+.wali-registration-review-row strong {
+  min-width: 0;
+  color: #314239;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.wali-registration-consent {
+  margin: 15px 0 0;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.65;
+}
+
+.wali-registration-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 20px 30px 0;
+  padding: 11px 13px;
+  color: #8f302a;
+  background: #fff3f1;
+  border: 1px solid #f2d2ce;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.wali-registration-alert > span {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: #fff;
+  background: #b9473f;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.wali-registration-form-actions {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 30px;
+  background: #fbfaf7;
+  border-top: 1px solid #eeeae1;
+}
+
+.wali-registration-form-actions.is-first-step {
+  justify-content: space-between;
+}
+
+.wali-registration-button,
+.wali-registration-back-link {
+  display: inline-flex;
+  min-height: 41px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.wali-registration-button {
+  color: #fff;
+  background: var(--forest-900);
+  border: 1px solid var(--forest-900);
+}
+
+.wali-registration-button:hover:not(:disabled) {
+  background: var(--forest-800);
+  border-color: var(--forest-800);
+}
+
+.wali-registration-button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+
+.wali-registration-button-secondary,
+.wali-registration-back-link {
+  color: #53635a;
+  background: #fff;
+  border: 1px solid #dfe5e1;
+}
+
+.wali-registration-button-secondary:hover:not(:disabled),
+.wali-registration-back-link:hover {
+  color: var(--forest-900);
+  background: #f4f7f4;
+  border-color: #c8d5cc;
+}
+
+.wali-registration :is(button, a):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.wali-registration-state,
+.wali-registration-success {
+  display: flex;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.wali-registration-state h2,
+.wali-registration-success h2 {
+  margin: 12px 0 6px;
+  color: var(--forest-900);
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.wali-registration-state p,
+.wali-registration-success > p {
+  max-width: 570px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.wali-registration-state-error > svg {
+  color: var(--gold-ink);
+}
+
+.wali-registration-state-error .wali-registration-button {
+  margin-top: 18px;
+}
+
+.wali-registration-spinner {
+  width: 29px;
+  height: 29px;
+  border: 3px solid #e5ece7;
+  border-top-color: var(--forest-700);
+  border-radius: 50%;
+  animation: wali-registration-spin 800ms linear infinite;
+}
+
+@keyframes wali-registration-spin {
+  to { transform: rotate(360deg); }
+}
+
+.wali-registration-success {
+  min-height: 340px;
+  padding: 40px 28px;
+}
+
+.wali-registration-success-icon {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  color: #26733e;
+  background: #e4f5e9;
+  border-radius: 50%;
+}
+
+.wali-registration-success .wali-registration-eyebrow {
+  margin-top: 19px;
+  color: var(--gold-ink);
+}
+
+.wali-registration-success h2 {
+  margin-top: 8px;
+  font-size: clamp(21px, 2.3vw, 26px);
+}
+
+.wali-registration-success > p strong {
+  color: var(--forest-900);
+}
+
+.wali-registration-pending {
+  display: inline-block;
+  margin: 0 2px;
+  padding: 2px 8px;
+  color: #896619;
+  background: #fff2d5;
+  border-radius: 99px;
+  font-size: 10px;
+  font-weight: 700;
+  vertical-align: 1px;
+}
+
+.wali-registration-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+@media (max-width: 720px) {
+  .wali-registration-intro {
+    margin-bottom: 14px;
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .wali-registration-stepper {
+    gap: 4px;
+    padding: 13px 14px;
+  }
+
+  .wali-registration-step {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .wali-registration-step-line {
+    position: absolute;
+    top: 14px;
+    left: 37px;
+    right: 7px;
+    height: 1px;
+    margin: 0;
+  }
+
+  .wali-registration-fields {
+    padding: 22px;
+  }
+
+  .wali-registration-alert {
+    margin: 16px 22px 0;
+  }
+
+  .wali-registration-form-actions {
+    padding: 13px 22px;
+  }
+}
+
+@media (max-width: 520px) {
+  .wali-registration-intro h2 {
+    font-size: 22px;
+  }
+
+  .wali-registration-intro > p {
+    font-size: 12px;
+  }
+
+  .wali-registration-stepper {
+    padding: 12px 10px;
+  }
+
+  .wali-registration-step {
+    font-size: 9px;
+  }
+
+  .wali-registration-step-line {
+    left: 33px;
+    right: 4px;
+  }
+
+  .wali-registration-fields {
+    padding: 19px 16px;
+  }
+
+  .wali-registration-section-heading {
+    align-items: flex-start;
+    margin-bottom: 18px;
+  }
+
+  .wali-registration-section-heading h3 {
+    font-size: 15px;
+  }
+
+  .wali-registration-grid,
+  .wali-registration-review {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .wali-registration-field-full {
+    grid-column: auto;
+  }
+
+  .wali-registration-alert {
+    margin: 14px 16px 0;
+  }
+
+  .wali-registration-form-actions {
+    min-height: 66px;
+    padding: 11px 16px;
+  }
+
+  .wali-registration-button,
+  .wali-registration-back-link {
+    min-height: 40px;
+    padding: 9px 11px;
+    font-size: 10.5px;
+  }
+
+  .wali-registration-success-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .wali-registration-success-actions > * {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wali-registration-spinner {
+    animation-duration: 1.5s;
+  }
+
+  .wali-registration :is(input, select, textarea, button, a) {
+    transition: none;
+  }
+}

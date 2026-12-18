@@ -1,0 +1,550 @@
+.wali-layout {
+  display: grid;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  grid-template-columns: 252px minmax(0, 1fr);
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.wali-layout * {
+  box-sizing: border-box;
+}
+
+.wali-layout :is(h1, h2, h3, h4) {
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+}
+
+.wali-sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 22px 16px 18px;
+  color: var(--white);
+  background: linear-gradient(180deg, var(--forest-900), var(--forest-950));
+  border-right: 1px solid rgba(223, 184, 90, 0.12);
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
+.wali-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 8px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.wali-brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  overflow: hidden;
+  background: transparent;
+  border-radius: 50%;
+}
+
+.wali-brand-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.wali-brand-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wali-brand-copy strong {
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.wali-brand-copy > span {
+  color: #dfb85a;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.wali-sidebar-menu {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 17px;
+}
+
+.wali-menu-label {
+  margin: 0 12px 8px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.85px;
+  text-transform: uppercase;
+}
+
+.wali-sidebar-link {
+  display: flex;
+  min-width: 0;
+  min-height: 45px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 13px;
+  color: rgba(255, 255, 255, 0.83);
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.wali-sidebar-link > svg {
+  flex: 0 0 auto;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.wali-sidebar-link:hover,
+.wali-sidebar-link.active {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.wali-sidebar-link.active {
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+.wali-sidebar-link.active > svg {
+  color: var(--gold-light);
+}
+
+.wali-sidebar-link:focus-visible,
+.wali-logout-button:focus-visible {
+  outline: 3px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+.wali-logout-button {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 11px;
+  margin-top: 16px;
+  padding: 10px 12px;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.wali-logout-button:hover:not(:disabled) {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.wali-logout-button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.wali-main {
+  display: flex;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--cream);
+  scrollbar-color: #bcc9c1 var(--cream);
+}
+
+.wali-header {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  display: flex;
+  min-height: 80px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 15px clamp(20px, 2.2vw, 34px);
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e9e5da;
+  backdrop-filter: blur(12px);
+}
+
+.wali-header > div:first-child {
+  min-width: 0;
+}
+
+.wali-header h1 {
+  margin: 0 0 4px;
+  color: var(--forest-900);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.wali-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.wali-profile-menu {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.wali-profile-trigger {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 9px 4px 5px;
+  color: #405148;
+  background: #fff;
+  border: 1px solid #e8e7df;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.wali-profile-trigger:hover,
+.wali-profile-trigger[aria-expanded="true"] {
+  background: #fbfaf7;
+  border-color: #cdd9d1;
+}
+
+.wali-profile-trigger:focus-visible,
+.wali-profile-photo-action:focus-visible,
+.wali-profile-dropdown-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.wali-profile-trigger-avatar,
+.wali-profile-dropdown-avatar {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  overflow: hidden;
+  color: var(--forest-900);
+  background: var(--gold-light);
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.wali-profile-trigger-avatar img,
+.wali-profile-dropdown-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wali-profile-trigger-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.wali-profile-trigger-copy strong {
+  max-width: 150px;
+  overflow: hidden;
+  color: var(--forest-900);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wali-profile-trigger-copy span {
+  color: #818b85;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.wali-profile-trigger > svg {
+  flex: 0 0 auto;
+  color: #758078;
+}
+
+.wali-profile-dropdown {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 9px);
+  right: 0;
+  width: min(300px, calc(100vw - 32px));
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #e6e5dc;
+  border-radius: 13px;
+  box-shadow: 0 14px 38px rgba(20, 57, 45, 0.16);
+}
+
+.wali-profile-dropdown-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 8px 12px;
+  border-bottom: 1px solid #eeece5;
+}
+
+.wali-profile-dropdown-avatar {
+  width: 42px;
+  height: 42px;
+  font-size: 15px;
+}
+
+.wali-profile-dropdown-heading > span:last-child {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wali-profile-dropdown-heading strong {
+  overflow: hidden;
+  color: var(--forest-900);
+  font-size: 12px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wali-profile-dropdown-heading small {
+  overflow: hidden;
+  color: #818b85;
+  font-size: 10px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wali-profile-file-input {
+  display: none;
+}
+
+.wali-profile-photo-action,
+.wali-profile-dropdown-link {
+  display: flex;
+  width: 100%;
+  min-height: 40px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+  padding: 9px 10px;
+  color: #405148;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wali-profile-photo-action:hover:not(:disabled),
+.wali-profile-dropdown-link:hover {
+  color: var(--forest-900);
+  background: #f4f7f4;
+}
+
+.wali-profile-photo-action svg,
+.wali-profile-dropdown-link svg {
+  flex: 0 0 auto;
+  color: var(--forest-700);
+}
+
+.wali-profile-photo-action:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.wali-profile-photo-hint {
+  display: block;
+  margin: 0 10px 8px 37px;
+  color: #818b85;
+  font-size: 9.5px;
+  line-height: 1.4;
+}
+
+.wali-profile-photo-message {
+  margin: 5px 8px 7px;
+  color: #9f3f37;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.wali-profile-photo-message.is-success {
+  color: #26733e;
+}
+
+.wali-content {
+  width: min(100%, 1600px);
+  flex: 1 0 auto;
+  margin: 0 auto;
+  padding: 24px clamp(20px, 2.2vw, 34px) 36px;
+}
+
+@media (max-height: 680px) and (min-width: 721px) {
+  .wali-sidebar {
+    padding-top: 15px;
+    padding-bottom: 12px;
+  }
+
+  .wali-sidebar-brand {
+    padding-bottom: 14px;
+  }
+
+  .wali-sidebar-link {
+    min-height: 38px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  .wali-logout-button {
+    min-height: 40px;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .wali-layout {
+    display: flex;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    flex-direction: column;
+    overflow: visible;
+  }
+
+  .wali-sidebar {
+    position: relative;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    padding: 14px 16px 16px;
+  }
+
+  .wali-sidebar-brand {
+    padding: 0 3px 13px;
+  }
+
+  .wali-brand-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .wali-sidebar-menu {
+    display: grid;
+    flex: initial;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 14px;
+  }
+
+  .wali-menu-label {
+    grid-column: 1 / -1;
+    margin-bottom: 3px;
+  }
+
+  .wali-sidebar-link {
+    min-height: 40px;
+    gap: 8px;
+    padding: 8px 9px;
+    font-size: 11.5px;
+  }
+
+  .wali-sidebar-link > svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .wali-logout-button {
+    min-height: 40px;
+    margin-top: 12px;
+  }
+
+  .wali-main {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .wali-header {
+    position: static;
+    min-height: 70px;
+    padding: 13px 18px;
+  }
+
+  .wali-profile-trigger {
+    min-height: 42px;
+    gap: 7px;
+    padding-right: 7px;
+  }
+
+  .wali-profile-trigger-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .wali-profile-trigger-copy {
+    display: none;
+  }
+
+  .wali-header h1 {
+    font-size: 17px;
+  }
+
+  .wali-content {
+    padding: 18px 16px 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wali-sidebar-link,
+  .wali-logout-button,
+  .wali-profile-trigger {
+    transition: none;
+  }
+}

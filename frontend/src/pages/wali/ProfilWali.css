@@ -1,0 +1,320 @@
+.profil-wali-page {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.profil-wali-page :is(h1, h2, h3) {
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.profil-wali-heading {
+  margin-bottom: 19px;
+}
+
+.profil-wali-heading > span {
+  color: var(--gold-ink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  line-height: 1.5;
+}
+
+.profil-wali-heading h1 {
+  margin: 6px 0 5px;
+  color: var(--forest-900);
+  font-size: clamp(23px, 2.2vw, 28px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.profil-wali-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.profil-wali-card {
+  width: 100%;
+  padding: 24px 27px;
+  background: var(--white);
+  border: 1px solid #e8e4d9;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(20, 57, 45, 0.025);
+}
+
+.profil-wali-card-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.profil-wali-avatar {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  place-items: center;
+  overflow: hidden;
+  color: var(--gold);
+  background: var(--forest-900);
+  border-radius: 50%;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.profil-wali-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profil-wali-card-heading > div:last-child {
+  min-width: 0;
+}
+
+.profil-wali-card-heading h2 {
+  margin: 0 0 4px;
+  color: var(--forest-900);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.profil-wali-card-heading span {
+  color: var(--gold-ink);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.profil-wali-divider {
+  height: 1px;
+  margin-bottom: 18px;
+  background: #eeeae1;
+}
+
+.profil-wali-card form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 17px;
+}
+
+.profil-wali-card form h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 15px;
+  color: var(--forest-900);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.profil-wali-form-group {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.profil-wali-form-group-full {
+  grid-column: 1 / -1;
+}
+
+.profil-wali-form-group label {
+  margin-bottom: 6px;
+  color: #405148;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.profil-wali-form-group :is(input, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid #dfe5e1;
+  border-radius: 8px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.profil-wali-form-group textarea {
+  min-height: 78px;
+  resize: vertical;
+}
+
+.profil-wali-form-group :is(input, textarea)::placeholder {
+  color: #9aa49e;
+  opacity: 1;
+}
+
+.profil-wali-form-group :is(input, textarea):focus {
+  border-color: var(--forest-700);
+  box-shadow: 0 0 0 3px rgba(31, 98, 76, 0.12);
+}
+
+.profil-wali-form-group input[readonly] {
+  color: #65746c;
+  background: #f6f7f4;
+  cursor: default;
+}
+
+.profil-wali-form-group small {
+  margin-top: 5px;
+  color: #818b85;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.profil-wali-pesan {
+  grid-column: 1 / -1;
+  margin: 2px 0 14px;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.profil-wali-pesan.success {
+  color: #26733e;
+  background: #eaf6ed;
+  border-color: #d4ebd9;
+}
+
+.profil-wali-pesan.error {
+  color: #9f3f37;
+  background: #fff3f1;
+  border-color: #f2d2ce;
+}
+
+.profil-wali-actions {
+  display: flex;
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+}
+
+.profil-wali-actions button {
+  display: inline-flex;
+  min-height: 41px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 17px;
+  color: var(--white);
+  background: var(--forest-900);
+  border: 1px solid var(--forest-900);
+  border-radius: 8px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.profil-wali-actions button:hover:not(:disabled) {
+  background: var(--forest-800);
+  border-color: var(--forest-800);
+}
+
+.profil-wali-actions button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.profil-wali-page :is(button, input, textarea):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.profil-wali-information {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 17px;
+  color: #746b58;
+  background: #f5edda;
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+}
+
+.profil-wali-information strong {
+  color: #735b24;
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+.profil-wali-information p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.profil-wali-loading,
+.profil-wali-error {
+  padding: 28px 20px;
+  color: var(--muted);
+  background: var(--white);
+  border: 1px solid #e8e4d9;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.profil-wali-error {
+  color: #9f3f37;
+}
+
+.profil-wali-error h3 {
+  margin-bottom: 7px;
+  color: var(--forest-900);
+  font-size: 17px;
+}
+
+.profil-wali-error button {
+  min-height: 39px;
+  margin-top: 8px;
+  padding: 9px 14px;
+  color: var(--white);
+  background: var(--forest-900);
+  border: 0;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 680px) {
+  .profil-wali-card {
+    padding: 19px 18px;
+  }
+
+  .profil-wali-card form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .profil-wali-form-group-full {
+    grid-column: auto;
+  }
+
+  .profil-wali-actions button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profil-wali-form-group :is(input, textarea),
+  .profil-wali-actions button {
+    transition: none;
+  }
+}

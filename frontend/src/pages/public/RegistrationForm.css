@@ -1,0 +1,211 @@
+/* Pembungkus utama formulir pendaftaran. */
+.registration-form {
+  width: 100%;
+  max-width: 864px;
+  margin: 0 auto;
+  padding: 36px;
+  background-color: #ffffff;
+  border: 1px solid #dfe5e1;
+  border-radius: 16px;
+}
+
+/* Bagian setiap tahap formulir. */
+.form-section {
+  width: 100%;
+}
+
+/* Judul dan deskripsi formulir. */
+.form-section h3 {
+  margin: 0 0 8px;
+  color: #103a2d;
+  font-family: "Lora", serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.form-section > p {
+  margin: 0 0 28px;
+  color: #68756f;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Susunan input dua kolom. */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 24px;
+}
+
+/* Grup label dan input. */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+/* Input yang menggunakan lebar penuh. */
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+/* Label setiap input. */
+.form-group label {
+  color: #17231f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Tampilan input, select, dan textarea. */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 1px solid #dfe5e1;
+  border-radius: 9px;
+  outline: none;
+  background-color: #ffffff;
+  color: #17231f;
+  font-family: inherit;
+  font-size: 15px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Mengatur tinggi area teks. */
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Tampilan placeholder. */
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #89938e;
+}
+
+/* Efek ketika input dipilih. */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #1f624c;
+  box-shadow: 0 0 0 3px rgba(31, 98, 76, 0.1);
+}
+
+/* Area tombol formulir. */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* Tombol kembali dan lanjutkan. */
+.form-actions-between {
+  justify-content: space-between;
+}
+
+/* Tampilan dasar tombol. */
+.form-button {
+  min-height: 48px;
+  padding: 0 30px;
+  border: 1px solid #103a2d;
+  border-radius: 9px;
+  background-color: #103a2d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Efek hover tombol utama. */
+.form-button:hover {
+  border-color: #1f624c;
+  background-color: #1f624c;
+}
+
+/* Tombol sekunder untuk kembali. */
+.form-button-secondary {
+  background-color: #ffffff;
+  color: #103a2d;
+}
+
+/* Efek hover tombol kembali. */
+.form-button-secondary:hover {
+  background-color: #f1f7f4;
+  color: #103a2d;
+}
+
+/* Ringkasan data pada tahap konfirmasi. */
+.confirmation-section {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #dfe5e1;
+  border-radius: 10px;
+  background-color: #f8f6ed;
+}
+
+/* Judul setiap kelompok ringkasan. */
+.confirmation-section h4 {
+  margin: 0 0 16px;
+  color: #103a2d;
+  font-family: "Lora", serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Informasi pada ringkasan. */
+.confirmation-section p {
+  margin: 0 0 10px;
+  color: #68756f;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* Penegasan label pada ringkasan. */
+.confirmation-section strong {
+  color: #17231f;
+}
+
+/* Tampilan untuk layar tablet dan ponsel. */
+@media (max-width: 640px) {
+  .registration-form {
+    padding: 22px 18px;
+    border-radius: 12px;
+  }
+
+  .form-section h3 {
+    font-size: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .form-group-full {
+    grid-column: auto;
+  }
+
+  .form-actions {
+    gap: 10px;
+  }
+
+  .form-button {
+    padding: 0 20px;
+  }
+
+  .confirmation-section {
+    padding: 17px;
+  }
+}

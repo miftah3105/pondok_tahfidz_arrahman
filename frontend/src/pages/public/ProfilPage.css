@@ -1,0 +1,903 @@
+/* ==========================================
+   PROFIL PAGE - GLOBAL
+========================================== */
+
+.profil-page {
+  --profil-font-body: "DM Sans", Arial, sans-serif;
+  --profil-font-heading: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--profil-font-body);
+}
+
+.profil-page :is(h1, h2, h3) {
+  font-family: var(--profil-font-heading);
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.profil-page p {
+  font-family: var(--profil-font-body);
+  overflow-wrap: break-word;
+}
+
+.profil-container {
+  width: min(1180px, calc(100% - 48px));
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+.profil-label {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--gold-ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.profil-hero {
+  position: relative;
+  display: flex;
+  min-height: 438px;
+  align-items: center;
+  padding: 78px 0 82px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.profil-hero .profil-container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.profil-hero .profil-label {
+  margin-bottom: 22px;
+  padding: 6px 13px;
+  color: var(--forest-50);
+  background: #ffffff17;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.profil-hero h1 {
+  max-width: 900px;
+  padding-inline: 8px;
+  margin: 0 auto 20px;
+  color: var(--white);
+  font-family: var(--profil-font-heading);
+  font-size: clamp(38px, 4.8vw, 58px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  text-wrap: balance;
+}
+
+.profil-hero p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #d3e3da;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   ABOUT SECTION
+========================================== */
+
+.profil-about {
+  padding: 96px 0 112px;
+  background: var(--white);
+}
+
+.profil-about-grid {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  align-items: center;
+  gap: clamp(48px, 6vw, 82px);
+}
+
+.profil-about-grid > * {
+  min-width: 0;
+}
+
+.profil-about-visual {
+  position: relative;
+  isolation: isolate;
+}
+
+.profil-about-visual::before {
+  position: absolute;
+  z-index: -1;
+  right: 22px;
+  bottom: -18px;
+  left: -18px;
+  height: 74%;
+  content: "";
+  background: var(--gold-light);
+  border: 1px solid #dfb85a55;
+  border-radius: 30px;
+}
+
+.profil-about-image {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--cream-dark);
+  border: 6px solid var(--white);
+  border-radius: 30px;
+  box-shadow: 0 24px 65px rgba(20, 57, 45, 0.18);
+}
+
+.profil-about-image::after {
+  position: absolute;
+  z-index: 3;
+  inset: 42% 0 0;
+  content: "";
+  background: linear-gradient(180deg, transparent, rgba(7, 32, 24, 0.45));
+  pointer-events: none;
+}
+
+.profil-about-image img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.profil-about-visual:hover .profil-about-image img {
+  transform: scale(1.035);
+}
+
+.profil-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: var(--forest-900);
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(223, 184, 90, 0.2),
+      transparent 70%
+    ),
+    var(--forest-50);
+}
+
+.profil-image-placeholder span {
+  font-family: var(--profil-font-heading);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profil-about-caption {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 17px;
+  color: var(--white);
+  background: rgba(12, 43, 34, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 17px;
+  box-shadow: 0 12px 30px rgba(12, 43, 34, 0.18);
+  backdrop-filter: blur(12px);
+}
+
+.profil-about-caption-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--forest-950);
+  background: var(--gold);
+  border-radius: 13px;
+}
+
+.profil-about-caption span,
+.profil-about-caption strong {
+  display: block;
+}
+
+.profil-about-caption span {
+  margin-bottom: 3px;
+  color: #e9c96e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.profil-about-caption strong {
+  min-width: 0;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: break-word;
+}
+
+.profil-about-caption svg {
+  flex-shrink: 0;
+}
+
+.profil-about-text h2 {
+  max-width: 540px;
+  margin: 0 0 20px;
+  color: var(--forest-900);
+  font-family: var(--profil-font-heading);
+  font-size: clamp(32px, 3.3vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.profil-about-text h2 span {
+  color: var(--gold-ink);
+}
+
+.profil-about-text p {
+  margin: 0 0 15px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.profil-about-highlights {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.profil-about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.profil-about-highlight > span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--forest-900);
+  background: var(--gold-light);
+  border: 1px solid #dfb85a66;
+  border-radius: 13px;
+}
+
+.profil-about-highlight > div {
+  min-width: 0;
+}
+
+.profil-about-highlight strong,
+.profil-about-highlight small {
+  display: block;
+}
+
+.profil-about-highlight strong {
+  margin-bottom: 3px;
+  color: var(--forest-950);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profil-about-highlight small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.profil-section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.profil-section-heading h2 {
+  margin: 0 0 16px;
+  color: #103a2d;
+  font-family: var(--profil-font-heading);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.profil-section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.profil-section-heading > * {
+  min-width: 0;
+}
+
+/* ==========================================
+   VISI MISI
+========================================== */
+
+.profil-visi-misi {
+  padding: 64px 0 58px;
+  background: #f5f2e9;
+}
+
+.profil-visi-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr);
+  align-items: end;
+  gap: 42px;
+  max-width: none;
+  margin: 0 0 28px;
+  text-align: left;
+}
+
+.profil-visi-heading .profil-label {
+  margin-bottom: 10px;
+}
+
+.profil-visi-heading h2 {
+  margin: 0;
+  font-size: clamp(27px, 2.7vw, 34px);
+  line-height: 1.22;
+  font-weight: 700;
+}
+
+.profil-visi-heading-copy {
+  min-width: 0;
+}
+
+.profil-visi-heading p {
+  max-width: 390px;
+  margin: 0 0 2px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.profil-visi-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.profil-visi-grid > * {
+  min-width: 0;
+}
+
+.profil-visi-card,
+.profil-misi-card {
+  position: relative;
+  overflow: hidden;
+  padding: 27px 30px;
+  border-radius: 19px;
+}
+
+.profil-visi-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 318px;
+  color: var(--forest-950);
+  background: #f3e7c1;
+  border: 1px solid #e7d69f;
+  box-shadow: 0 10px 26px rgba(20, 57, 45, 0.05);
+}
+
+.profil-visi-card::after {
+  position: absolute;
+  right: -48px;
+  bottom: -72px;
+  width: 190px;
+  height: 190px;
+  content: "";
+  border: 1px solid rgba(139, 101, 27, 0.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(255, 255, 255, 0.12), 0 0 0 38px rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+.profil-misi-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 26px rgba(20, 57, 45, 0.04);
+}
+
+.profil-visi-card .profil-icon {
+  color: var(--forest-900);
+  background: rgba(16, 58, 45, 0.08);
+}
+
+.profil-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  margin-bottom: 17px;
+  color: var(--gold-ink);
+  background: rgba(223, 184, 90, 0.2);
+  border-radius: 13px;
+}
+
+.profil-card-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--gold-ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.profil-visi-card h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 390px;
+  margin: 0;
+  color: var(--forest-950);
+  font-family: var(--profil-font-heading);
+  font-size: clamp(23px, 2.2vw, 28px);
+  font-weight: 700;
+  line-height: 1.38;
+}
+
+.profil-misi-card h3 {
+  margin: 0 0 18px;
+  color: var(--forest-900);
+  font-family: var(--profil-font-heading);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.profil-misi-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profil-misi-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profil-misi-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+  color: var(--forest-900);
+  background: #f2f0e8;
+  border: 1px solid #e6e2d4;
+  border-radius: 50%;
+}
+
+.profil-misi-item p {
+  min-width: 0;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+/* MOTTO */
+
+.profil-motto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 16px;
+  padding: 17px 24px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid #e7e0d1;
+  border-radius: 14px;
+}
+
+.profil-motto > svg {
+  flex-shrink: 0;
+  color: var(--forest-700);
+}
+
+.profil-motto span {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.profil-motto h3 {
+  margin: 4px 0 0;
+  color: var(--forest-900);
+  font-family: var(--profil-font-heading);
+  overflow-wrap: break-word;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+/* ==========================================
+   KONTEN TAMBAHAN ADMIN
+========================================== */
+
+.profil-konten-admin {
+  padding: clamp(48px, 6vw, 64px) 0;
+  background: var(--white);
+}
+
+.profil-konten-admin .profil-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.profil-admin-card {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 35px;
+  padding: 25px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.profil-admin-card > * {
+  min-width: 0;
+}
+
+.profil-admin-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.profil-admin-card h2 {
+  margin: 0 0 15px;
+  color: #103a2d;
+  font-family: var(--profil-font-heading);
+  overflow-wrap: break-word;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.profil-admin-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
+.profil-loading {
+  padding: 30px;
+  color: #69776e;
+  text-align: center;
+  font-size: 14px;
+}
+
+.profil-error {
+  padding: 20px;
+  color: var(--red);
+  text-align: center;
+  background: #fff3d9;
+  border-radius: 12px;
+}
+
+/* ==========================================
+   CTA
+========================================== */
+
+.profil-cta {
+  position: relative;
+  padding: clamp(72px, 7.5vw, 92px) 0;
+  overflow: hidden;
+  text-align: center;
+  background: var(--gold);
+}
+
+.profil-cta::before,
+.profil-cta::after {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  content: "";
+  border: 1px solid rgba(16, 58, 45, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.profil-cta::before {
+  top: -190px;
+  left: -100px;
+}
+
+.profil-cta::after {
+  right: -100px;
+  bottom: -210px;
+}
+
+.profil-cta .profil-container {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+}
+
+.profil-cta .profil-label {
+  color: var(--forest-900);
+}
+
+.profil-cta h2 {
+  margin: 0 0 20px;
+  color: var(--forest-950);
+  font-family: var(--profil-font-heading);
+  font-size: clamp(31px, 3.6vw, 42px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.profil-cta p {
+  max-width: 550px;
+  margin: 0 auto 32px;
+  color: rgba(23, 35, 31, 0.76);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.profil-cta .profil-container > * {
+  min-width: 0;
+}
+
+.profil-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 53px;
+  padding: 0 32px;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--forest-900);
+  border: 1px solid var(--forest-900);
+  border-radius: 9px;
+  transition: all 0.25s ease;
+}
+
+.profil-cta-button:hover {
+  color: var(--white);
+  background: var(--forest-950);
+  border-color: var(--forest-950);
+  transform: translateY(-3px);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+  .profil-about-grid {
+    gap: 45px;
+  }
+
+  .profil-visi-grid {
+    grid-template-columns: 1fr 1.2fr;
+  }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+  .profil-container {
+    width: calc(100% - 36px);
+  }
+
+  .profil-hero {
+    min-height: 0;
+    padding: 75px 0 65px;
+  }
+
+  .profil-hero h1 {
+    font-size: 35px;
+  }
+
+  .profil-hero p {
+    font-size: 13px;
+  }
+
+  .profil-about {
+    padding: 70px 0;
+  }
+
+  .profil-visi-misi {
+    padding: 58px 0;
+  }
+
+  .profil-about-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .profil-about-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .profil-about-caption {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    gap: 10px;
+    padding: 11px 12px;
+  }
+
+  .profil-about-caption-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .profil-about-caption strong {
+    font-size: 12px;
+  }
+
+  .profil-about-text h2 {
+    font-size: 31px;
+  }
+
+  .profil-about-visual::before {
+    right: 12px;
+    bottom: -12px;
+    left: -8px;
+    border-radius: 23px;
+  }
+
+  .profil-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .profil-visi-heading {
+    grid-template-columns: 1fr;
+    gap: 11px;
+    margin-bottom: 24px;
+  }
+
+  .profil-visi-heading h2 {
+    font-size: 29px;
+  }
+
+  .profil-visi-heading p {
+    max-width: 520px;
+    font-size: 13px;
+  }
+
+  .profil-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .profil-visi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profil-visi-card {
+    min-height: 260px;
+    padding: 25px;
+  }
+
+  .profil-visi-card h3 {
+    font-size: 25px;
+  }
+
+  .profil-misi-card {
+    padding: 24px;
+  }
+
+  .profil-misi-card h3 {
+    font-size: 22px;
+  }
+
+  .profil-misi-list {
+    gap: 12px;
+  }
+
+  .profil-misi-item {
+    align-items: flex-start;
+  }
+
+  .profil-misi-item > span {
+    margin-top: 1px;
+  }
+
+  .profil-motto {
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 22px;
+  }
+
+  .profil-motto h3 {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .profil-admin-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 17px;
+  }
+
+  .profil-admin-card img {
+    height: 230px;
+  }
+
+  .profil-admin-card h2 {
+    font-size: 23px;
+  }
+
+  .profil-admin-card p {
+    font-size: 13px;
+  }
+
+  .profil-cta {
+    padding: 75px 0;
+  }
+
+  .profil-cta h2 {
+    font-size: 32px;
+  }
+
+  .profil-cta-button {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+  .profil-hero h1 {
+    font-size: 30px;
+  }
+
+}

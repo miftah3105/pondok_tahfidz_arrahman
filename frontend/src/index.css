@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+:root {
+  --forest-950: #0c2b22;
+  --forest-900: #103a2d;
+  --forest-800: #174c3b;
+  --forest-700: #1f624c;
+  --forest-100: #e2efe9;
+  --forest-50: #f1f7f4;
+  --cream: #f9f5ed;
+  --cream-dark: #efe7d9;
+  --gold: #dfb85a;
+  --gold-light: #f5e7bd;
+  --gold-ink: #8b651b;
+  --ink: #17231f;
+  --muted: #68756f;
+  --line: #dfe5e1;
+  --white: #fff;
+  --red: #b9473f;
+  --shadow: 0 18px 50px #14392d1a;
+  --brand-hero-background:
+    radial-gradient(circle at 85% 45%, rgba(41, 104, 73, 0.55), transparent 35%),
+    linear-gradient(120deg, #0c2b22 0%, #103a2d 55%, #164735 100%);
+
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+}
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+img { max-width: 100%; }
+h1, h2, h3, h4, p { margin-top: 0; }
+::selection { background: var(--gold); color: var(--forest-900); }
+
+.public-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--white);
+  background: var(--brand-hero-background);
+}
+
+.public-hero::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  background-image:
+    linear-gradient(45deg, transparent 46%, #dfb85a 47%, transparent 49%),
+    linear-gradient(-45deg, transparent 46%, #dfb85a 47%, transparent 49%);
+  background-size: 55px 55px;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.public-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.public-hero h1 {
+  color: var(--white);
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+}
+
+.public-hero p {
+  color: #d0ded4;
+}

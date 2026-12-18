@@ -1,0 +1,232 @@
+.data-santri-wali {
+  width: 100%;
+}
+
+/* HEADER */
+.santri-wali-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.santri-wali-label {
+  color: #b18a36;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.santri-wali-heading h1 {
+  color: #103a2d;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin: 9px 0;
+}
+
+.santri-wali-heading p {
+  color: #7c857f;
+  font-size: 14px;
+  margin: 0;
+}
+
+.santri-wali-total {
+  background: #103a2d;
+  color: white;
+  padding: 18px 25px;
+  border-radius: 12px;
+  min-width: 125px;
+  text-align: center;
+}
+
+.santri-wali-total span {
+  display: block;
+  font-size: 12px;
+  color: #dfb85a;
+  margin-bottom: 7px;
+}
+
+.santri-wali-total strong {
+  font-size: 27px;
+}
+
+/* KARTU */
+.santri-wali-card {
+  background: white;
+  border: 1px solid #eee8dc;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.santri-wali-card-heading {
+  margin-bottom: 22px;
+}
+
+.santri-wali-card-heading h2 {
+  color: #103a2d;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.santri-wali-card-heading p {
+  color: #858d87;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* TABEL */
+.santri-wali-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.santri-wali-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.santri-wali-table th {
+  background: #f9f5ed;
+  color: #53635a;
+  padding: 15px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.santri-wali-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee8dc;
+  color: #46544b;
+  font-size: 13px;
+}
+
+.santri-wali-table tbody tr:hover {
+  background: #fcfaf6;
+}
+
+/* NAMA SANTRI */
+.santri-wali-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.santri-wali-name strong {
+  color: #103a2d;
+  font-size: 13px;
+}
+
+.santri-wali-avatar {
+  width: 35px;
+  height: 35px;
+  background: #f5edda;
+  color: #947027;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* STATUS */
+.santri-wali-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.santri-status-aktif {
+  background: #e4f5e9;
+  color: #26733e;
+}
+
+.santri-status-nonaktif {
+  background: #fce8e8;
+  color: #b53b3b;
+}
+
+.santri-status-menunggu {
+  background: #fff2d5;
+  color: #9b711e;
+}
+
+/* DATA KOSONG */
+.santri-wali-empty {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.santri-wali-empty-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.santri-wali-empty h3 {
+  color: #103a2d;
+  font-size: 17px;
+}
+
+.santri-wali-empty p {
+  color: #858d87;
+  font-size: 13px;
+}
+
+/* INFORMASI */
+.santri-wali-information {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: #f5edda;
+  border-left: 4px solid #dfb85a;
+  border-radius: 8px;
+}
+
+.santri-wali-information strong {
+  color: #735b24;
+  font-size: 13px;
+}
+
+.santri-wali-information p {
+  color: #746b58;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 7px 0 0;
+}
+
+/* LOADING DAN ERROR */
+.santri-wali-loading,
+.santri-wali-error {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.santri-wali-error {
+  color: #b53b3b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .santri-wali-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .santri-wali-heading h1 {
+    font-size: 24px;
+  }
+
+  .santri-wali-total {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .santri-wali-card {
+    padding: 17px;
+  }
+}

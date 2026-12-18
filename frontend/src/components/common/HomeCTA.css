@@ -1,0 +1,115 @@
+
+/* Mengatur area utama bagian CTA. */
+.home-cta {
+  padding: 80px 0;
+  background-color: #f9f5ed;
+}
+
+/* Mengatur lebar panel CTA. */
+.cta-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Mengatur panel utama CTA. */
+.cta-content {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 40px;
+  border-radius: 18px;
+  background-color: #103a2d;
+  text-align: center;
+}
+
+/* Memberikan pola dekoratif pada panel. */
+.cta-content::before {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      30deg,
+      transparent 0,
+      transparent 48px,
+      rgba(223, 184, 90, 0.08) 49px,
+      transparent 51px
+    );
+  content: '';
+  pointer-events: none;
+}
+
+/* Mengatur label CTA. */
+.cta-label {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #dfb85a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Mengatur judul CTA. */
+.cta-content h2 {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Memberikan warna emas pada bagian judul. */
+.cta-content h2 span {
+  color: #dfb85a;
+}
+
+/* Mengatur deskripsi CTA. */
+.cta-content p {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #e2efe9;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Mengatur tombol pendaftaran. */
+.cta-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 24px;
+  border-radius: 9px;
+  background-color: #dfb85a;
+  color: #103a2d;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+/* Memberikan efek ketika tombol diarahkan kursor. */
+.cta-button:hover {
+  background-color: #f5e7bd;
+  transform: translateY(-3px);
+}
+
+/* Menyesuaikan tampilan pada layar HP. */
+@media (max-width: 560px) {
+  .home-cta {
+    padding: 55px 0;
+  }
+
+  .cta-container {
+    width: calc(100% - 28px);
+  }
+
+  .cta-content {
+    padding: 55px 22px;
+  }
+}

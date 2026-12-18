@@ -1,0 +1,18 @@
+/* Mengatur tampilan area utama aplikasi. */
+.app {
+  min-height: 100vh;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+/* Mengatur judul utama. */
+.app h1 {
+  margin-bottom: 16px;
+  font-size: 32px;
+}
+
+/* Mengatur paragraf. */
+.app p {
+  font-size: 16px;
+  line-height: 1.6;
+}

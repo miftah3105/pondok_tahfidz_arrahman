@@ -1,0 +1,818 @@
+.admin-content {
+  color: var(--admin-ink);
+  font-size: 13px;
+}
+
+.admin-content :is(
+  .dashboard-admin,
+  .pendaftaran-page,
+  .santri-page,
+  .tagihan-page,
+  .transaksi-page,
+  .laporan-page,
+  .konten-page,
+  .detail-santri-page,
+  .detail-pendaftaran-container
+) {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  color: var(--admin-ink);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.admin-content :is(h1, h2, h3, h4) {
+  color: var(--admin-forest-900);
+  overflow-wrap: anywhere;
+}
+
+.admin-content :is(
+  .santri-page-header,
+  .pendaftaran-heading,
+  .tagihan-page-header,
+  .transaksi-page-header,
+  .laporan-page-header,
+  .konten-page-header,
+  .detail-santri-header,
+  .detail-pendaftaran-header
+) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 0 0 19px;
+}
+
+.admin-content :is(
+  .santri-page-header h1,
+  .pendaftaran-heading h1,
+  .tagihan-page-header h1,
+  .transaksi-page-header h1,
+  .laporan-page-header h1,
+  .konten-page-header h1,
+  .detail-santri-header h1,
+  .detail-pendaftaran-header h1
+) {
+  margin: 0 0 5px;
+  color: var(--admin-forest-900);
+  font-size: clamp(21px, 2vw, 25px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.admin-content :is(
+  .santri-page-header p,
+  .pendaftaran-heading p,
+  .tagihan-page-header p,
+  .transaksi-page-header p,
+  .laporan-page-header p,
+  .konten-page-header p,
+  .detail-santri-header p,
+  .detail-pendaftaran-header p
+) {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.admin-content button {
+  min-height: 38px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.admin-content button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+
+.admin-content button:focus-visible,
+.admin-content a:focus-visible,
+.admin-content input:focus-visible,
+.admin-content select:focus-visible,
+.admin-content textarea:focus-visible {
+  outline: 3px solid var(--admin-gold);
+  outline-offset: 2px;
+}
+
+.admin-content :is(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea) {
+  min-height: 40px;
+  padding: 9px 11px;
+  color: var(--admin-ink);
+  background: #fff;
+  border: 1px solid #dfe5e1;
+  border-radius: 8px;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.admin-content textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.admin-content :is(input, select, textarea)::placeholder {
+  color: #96a19a;
+  opacity: 1;
+}
+
+.admin-content :is(input, select, textarea):focus {
+  border-color: var(--admin-forest-700);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(31, 98, 76, 0.11);
+}
+
+.admin-content :is(.statistik-card, .summary-card, .tagihan-summary-card, .transaksi-summary-card, .laporan-summary-card, .konten-summary-card, .pendaftaran-summary) {
+  min-width: 0;
+  padding: 17px 18px;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 13px;
+  box-shadow: 0 5px 18px rgba(20, 57, 45, 0.025);
+}
+
+.admin-content :is(.statistik-grid, .santri-summary, .tagihan-summary, .transaksi-summary, .konten-summary, .laporan-summary) {
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.admin-content :is(.statistik-card h3, .summary-card span, .tagihan-summary-card span, .transaksi-summary-card span, .laporan-summary-card span, .konten-summary-card span, .pendaftaran-summary h3) {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--admin-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.admin-content :is(.statistik-card strong, .summary-card h2, .tagihan-summary-card h2, .transaksi-summary-card h2, .laporan-summary-card h2, .konten-summary-card h2, .pendaftaran-summary strong) {
+  display: block;
+  margin: 0 0 3px;
+  color: var(--admin-forest-900);
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.admin-content :is(.statistik-card p, .summary-card p, .tagihan-summary-card p, .transaksi-summary-card p, .laporan-summary-card p, .konten-summary-card p) {
+  margin: 0;
+  color: #87928b;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+.admin-content .dashboard-welcome {
+  display: flex;
+  min-height: 166px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 0 18px;
+  padding: 27px 30px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 45%, rgba(41, 104, 73, 0.55), transparent 35%),
+    linear-gradient(120deg, #0c2b22 0%, #103a2d 58%, #164735 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 17px;
+}
+
+.admin-content .dashboard-welcome > div:first-child {
+  min-width: 0;
+}
+
+.admin-content .dashboard-welcome-mark {
+  display: grid;
+  width: 82px;
+  height: 82px;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 13px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+}
+
+.admin-content .dashboard-welcome-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.admin-content .dashboard-welcome h1 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(23px, 2.4vw, 30px);
+  line-height: 1.3;
+}
+
+.admin-content .dashboard-welcome p {
+  max-width: 520px;
+  margin: 0;
+  color: #d5e1da;
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.admin-content .statistik-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.admin-content .statistik-card {
+  position: relative;
+  display: flex;
+  min-height: 135px;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px 42px 17px 17px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.admin-content .statistik-card-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--admin-forest-800);
+  background: var(--admin-forest-50);
+  border-radius: 11px;
+}
+
+.admin-content .statistik-card-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.admin-content .statistik-card-title {
+  margin: 1px 0 7px;
+  color: var(--admin-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.admin-content .statistik-card strong {
+  margin: 0 0 2px;
+  font-size: clamp(22px, 2vw, 27px);
+}
+
+.admin-content .statistik-card-note {
+  color: #87928b;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.admin-content .statistik-card-arrow {
+  position: absolute;
+  top: 19px;
+  right: 17px;
+  color: #9aa69e;
+  transition: color 150ms ease, transform 150ms ease;
+}
+
+.admin-content .statistik-card:hover {
+  border-color: #cad8ce;
+  box-shadow: 0 9px 24px rgba(20, 57, 45, 0.08);
+  transform: translateY(-1px);
+}
+
+.admin-content .statistik-card:hover .statistik-card-arrow {
+  color: var(--admin-forest-700);
+  transform: translate(2px, -2px);
+}
+
+.admin-content .statistik-card:focus-visible {
+  outline: 3px solid var(--admin-gold);
+  outline-offset: 3px;
+}
+
+.admin-content .dashboard-info {
+  margin-top: 18px;
+  padding: 22px 24px;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 14px;
+}
+
+.admin-content .dashboard-info h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.admin-content .dashboard-info-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.admin-content .dashboard-info-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--admin-forest-800);
+  background: var(--admin-forest-50);
+  border-radius: 11px;
+}
+
+.admin-content .dashboard-info-heading h2 {
+  margin-bottom: 4px;
+}
+
+.admin-content .dashboard-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 17px 0 0 50px;
+}
+
+.admin-content .dashboard-quick-links a {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  color: var(--admin-forest-800);
+  background: var(--admin-forest-50);
+  border: 1px solid #dfeae3;
+  border-radius: 8px;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.admin-content .dashboard-quick-links a:hover {
+  color: #fff;
+  background: var(--admin-forest-800);
+}
+
+.admin-content .dashboard-loading {
+  display: flex;
+  min-height: 135px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  color: var(--admin-muted);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid #e8e4d9;
+  border-radius: 13px;
+  font-size: 12px;
+}
+
+.admin-content .dashboard-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.admin-content .dashboard-error button {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  color: #fff;
+  background: #9f3f37;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-content .dashboard-info p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.admin-content :is(.santri-filter, .tagihan-filter, .transaksi-filter, .konten-filter) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.admin-content :is(.santri-filter input, .tagihan-filter input, .transaksi-filter input, .konten-filter input) {
+  width: 100%;
+}
+
+.admin-content :is(.santri-table-container, .pendaftaran-table-wrapper, .tagihan-table-container, .transaksi-table-container, .laporan-table-container, .konten-table-container) {
+  width: 100%;
+  overflow: auto;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 12px;
+  scrollbar-color: #bcc9c1 #f7f5ef;
+}
+
+.admin-content table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.admin-content :is(.santri-table, .pendaftaran-table, .tagihan-table, .transaksi-table, .laporan-table, .konten-table) {
+  min-width: 680px;
+}
+
+.admin-content table th {
+  padding: 11px 13px;
+  color: #53655b;
+  background: #f7f5ef;
+  border-bottom: 1px solid #e9e6dd;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-content table td {
+  padding: 11px 13px;
+  color: #4c5d53;
+  border-bottom: 1px solid #eeeae1;
+  font-size: 12px;
+  line-height: 1.5;
+  vertical-align: middle;
+}
+
+.admin-content table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.admin-content table tbody tr:hover {
+  background: #fcfbf8;
+}
+
+.admin-content :is(.empty-data, .santri-message, .tagihan-message, .tagihan-empty, .transaksi-message, .transaksi-empty, .laporan-message, .laporan-empty, .konten-message, .konten-empty, .pendaftaran-message, .pendaftaran-empty) {
+  padding: 26px 18px;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.admin-content :is(.santri-error, .tagihan-error, .transaksi-error, .laporan-error, .konten-error, .pendaftaran-error, .dashboard-error, .detail-pendaftaran-alert.error) {
+  padding: 12px 14px;
+  color: #9f3f37;
+  background: #fff3f1;
+  border: 1px solid #f2d2ce;
+  border-radius: 9px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.admin-content :is(.santri-error, .tagihan-error, .transaksi-error, .laporan-error, .konten-error) button {
+  margin-top: 8px;
+}
+
+.admin-content :is(.santri-status, .tagihan-status, .transaksi-status, .status-badge, .pendaftaran-status, .detail-status) {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.admin-content :is(.generate-spp-card, .laporan-filter-card, .konten-form-card, .detail-santri-card, .detail-pendaftaran-card) {
+  margin-bottom: 16px;
+  padding: 21px;
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(20, 57, 45, 0.025);
+}
+
+.admin-content :is(.generate-spp-card h3, .detail-santri-card h3, .detail-pendaftaran-card h2, .konten-form-header h2) {
+  color: var(--admin-forest-900);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.admin-content :is(.generate-spp-card p, .detail-status-description, .detail-pendaftaran-description) {
+  color: var(--admin-muted);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.admin-content :is(.detail-info-list, .detail-pendaftaran-grid) {
+  gap: 17px 20px;
+}
+
+.admin-content :is(.detail-info-item span, .detail-pendaftaran-field span) {
+  color: #818b85;
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+.admin-content :is(.detail-info-item strong, .detail-pendaftaran-field strong) {
+  color: #34473d;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.admin-content .detail-pendaftaran-container {
+  padding: 0;
+}
+
+.admin-content .detail-santri-card {
+  max-width: 920px;
+}
+
+.admin-content .detail-pendaftaran-card {
+  max-width: none;
+}
+
+.admin-content .detail-pendaftaran-alert.success {
+  padding: 11px 13px;
+  color: #26733e;
+  background: #eaf6ed;
+  border: 1px solid #d4ebd9;
+  border-radius: 9px;
+  font-size: 11.5px;
+}
+
+.admin-content .detail-pendaftaran-info {
+  padding: 12px 14px;
+  color: var(--admin-forest-800);
+  background: var(--admin-forest-50);
+  border: 1px solid #dce9e1;
+  border-radius: 9px;
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.admin-content .santri-total,
+.admin-content .tagihan-total,
+.admin-content .laporan-table-footer {
+  margin: 11px 0 0;
+  color: var(--admin-muted);
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.admin-content .transaksi-total-pembayaran {
+  margin: 0 0 14px;
+  padding: 17px 20px;
+  color: #fff;
+  background: linear-gradient(120deg, var(--admin-forest-950), var(--admin-forest-900));
+  border-radius: 13px;
+}
+
+.admin-content .transaksi-total-pembayaran span {
+  color: #d5e1da;
+  font-size: 10.5px;
+}
+
+.admin-content .transaksi-total-pembayaran h2 {
+  margin: 5px 0 0;
+  color: #fff;
+  font-size: 22px;
+}
+
+.admin-content .dashboard-error {
+  margin: 0 0 16px;
+}
+
+.admin-content .laporan-page {
+  padding: 0;
+}
+
+.admin-content .laporan-filter-card {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 17px;
+}
+
+.admin-content .laporan-summary-main {
+  color: #fff;
+  background: linear-gradient(120deg, var(--admin-forest-950), var(--admin-forest-900));
+  border-color: transparent;
+}
+
+.admin-content .laporan-summary-main :is(span, h2) {
+  color: #fff;
+}
+
+.admin-content .konten-form-card {
+  max-width: 900px;
+}
+
+.admin-content .konten-form-card :is(label, .konten-form-group label) {
+  color: #405148;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-content .konten-form-group {
+  margin-bottom: 14px;
+}
+
+.admin-content .konten-table-container {
+  margin-top: 0;
+}
+
+.admin-content .konten-filter {
+  grid-template-columns: minmax(220px, 1fr) minmax(180px, 250px);
+}
+
+.admin-content .detail-back-button,
+.admin-content .btn-kembali {
+  min-height: 37px;
+  margin-bottom: 14px;
+  padding: 8px 12px;
+  color: var(--admin-forest-800);
+  background: #fff;
+  border: 1px solid #dfe5e1;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.admin-content .detail-back-button:hover,
+.admin-content .btn-kembali:hover {
+  background: var(--admin-forest-50);
+}
+
+.admin-content .detail-action-buttons {
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.admin-content :is(.detail-button, .btn-terima, .btn-tolak) {
+  min-height: 39px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.admin-content .detail-button-primary {
+  background: var(--admin-forest-900);
+}
+
+.admin-content .detail-button-primary:hover:not(:disabled) {
+  background: var(--admin-forest-800);
+}
+
+.admin-content .detail-button-secondary {
+  color: #53635a;
+  background: #f3f5f2;
+  border: 1px solid #e0e5e0;
+}
+
+.admin-content .btn-terima {
+  background: var(--admin-forest-700);
+}
+
+.admin-content .btn-tolak {
+  background: #b9473f;
+}
+
+.admin-content .detail-pendaftaran-loading {
+  padding: 24px;
+  color: var(--admin-muted);
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.admin-content .dashboard-info,
+.admin-content .statistik-card,
+.admin-content .summary-card,
+.admin-content .tagihan-summary-card,
+.admin-content .transaksi-summary-card,
+.admin-content .laporan-summary-card,
+.admin-content .konten-summary-card,
+.admin-content .pendaftaran-summary,
+.admin-content .generate-spp-card,
+.admin-content .laporan-filter-card,
+.admin-content .konten-form-card,
+.admin-content .detail-santri-card,
+.admin-content .detail-pendaftaran-card {
+  box-shadow: 0 5px 18px rgba(20, 57, 45, 0.025);
+}
+
+@media (max-width: 1050px) {
+  .admin-content .statistik-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-content :is(.santri-summary, .tagihan-summary, .transaksi-summary, .laporan-summary, .konten-summary) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .admin-content :is(
+    .santri-page-header,
+    .pendaftaran-heading,
+    .tagihan-page-header,
+    .transaksi-page-header,
+    .laporan-page-header,
+    .konten-page-header,
+    .detail-santri-header,
+    .detail-pendaftaran-header
+  ) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .admin-content .dashboard-welcome {
+    min-height: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    padding: 22px;
+  }
+
+  .admin-content .laporan-filter-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-content .konten-filter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-content .detail-info-list,
+  .admin-content .detail-pendaftaran-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .admin-content .detail-action-buttons {
+    flex-direction: column;
+  }
+
+  .admin-content :is(.detail-action-buttons button, .detail-pendaftaran-actions button) {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .admin-content .statistik-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-content :is(.santri-summary, .tagihan-summary, .transaksi-summary, .laporan-summary, .konten-summary) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .admin-content :is(.statistik-card, .summary-card, .tagihan-summary-card, .transaksi-summary-card, .laporan-summary-card, .konten-summary-card) {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .admin-content :is(.santri-summary, .tagihan-summary, .transaksi-summary, .laporan-summary, .konten-summary) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-content button,
+  .admin-content .statistik-card {
+    transition: none;
+  }
+}
+
+@media print {
+  .admin-sidebar,
+  .admin-header {
+    display: none !important;
+  }
+
+  .admin-layout,
+  .admin-main,
+  .admin-content {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+}
